@@ -1,0 +1,363 @@
+[gd_scene load_steps=20 format=4 uid="uid://cxdydikkcffc1"]
+
+[ext_resource type="PackedScene" uid="uid://7nbc1w53xext" path="res://Scenes/box.tscn" id="1_g5cw1"]
+[ext_resource type="Script" uid="uid://b0n2vv5kq5biy" path="res://Scenes/level_3.gd" id="1_vwg62"]
+[ext_resource type="PackedScene" uid="uid://chlnj0dwsfk78" path="res://Scenes/character_body_2d.tscn" id="2_76ybr"]
+[ext_resource type="Script" uid="uid://bxw85mseou734" path="res://Scenes/interact_label.gd" id="4_vwg62"]
+[ext_resource type="FontFile" uid="uid://pvim8dkb8jj0" path="res://Assets/Ninja Adventure - Asset Pack/Ui/Font/NormalFont.ttf" id="5_jtv8s"]
+[ext_resource type="PackedScene" uid="uid://by7j38c7t7qu5" path="res://Scenes/phone.tscn" id="6_qf6rc"]
+[ext_resource type="Texture2D" uid="uid://dx3rr4m3fd0nh" path="res://Assets/Ninja Adventure - Asset Pack/Items/Scroll/ScrollEmpty.png" id="7_jtv8s"]
+[ext_resource type="Texture2D" uid="uid://khn3h0ixmjse" path="res://Assets/Other/Image_20260320_194313_435.png" id="7_n4vm5"]
+[ext_resource type="Texture2D" uid="uid://dx75bw84uxa7t" path="res://Assets/Other/world_tileset.png" id="8_5e78q"]
+[ext_resource type="Texture2D" uid="uid://dftxe0xt6iggn" path="res://Assets/Ninja Adventure - Asset Pack/Ui/Input/Keyboard/KeyE.png" id="8_5rvg2"]
+[ext_resource type="Script" uid="uid://tn2aosa6l4a7" path="res://Scenes/ekey.gd" id="9_jtv8s"]
+[ext_resource type="Script" uid="uid://chixkuoj11i07" path="res://Scenes/ekey_2.gd" id="11_c81s1"]
+[ext_resource type="Script" uid="uid://cbvfweifk1sx2" path="res://Scenes/interaction_label_3.gd" id="11_n4vm5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c81s1"]
+bg_color = Color(0.9181559, 0.24992675, 0.14076316, 1)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qf6rc"]
+radius = 478.59174
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_c81s1"]
+radius = 16.019043
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_fxnjf"]
+radius = 12.687264
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_l4wr6"]
+texture = ExtResource("8_5e78q")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:0/0 = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:0/0 = 0
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:0/0 = 0
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:0/0 = 0
+7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:0/0 = 0
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:1/0 = 0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:1/0 = 0
+7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:1/0 = 0
+8:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:2/0 = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:2/0 = 0
+5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:2/0 = 0
+6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:2/0 = 0
+7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:2/0 = 0
+8:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+1:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+3:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+6:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+0:12/0 = 0
+1:12/0 = 0
+2:12/0 = 0
+3:12/0 = 0
+4:12/0 = 0
+0:13/0 = 0
+1:13/0 = 0
+2:13/0 = 0
+3:13/0 = 0
+4:13/0 = 0
+5:13/0 = 0
+0:14/0 = 0
+1:14/0 = 0
+2:14/0 = 0
+3:14/0 = 0
+4:14/0 = 0
+0:15/0 = 0
+1:15/0 = 0
+2:15/0 = 0
+3:15/0 = 0
+2:4/size_in_atlas = Vector2i(3, 3)
+2:4/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_5rvg2"]
+physics_layer_0/collision_layer = 1
+sources/1 = SubResource("TileSetAtlasSource_l4wr6")
+
+[node name="level3" type="Node2D"]
+position = Vector2(422, 581)
+script = ExtResource("1_vwg62")
+
+[node name="Box" parent="." instance=ExtResource("1_g5cw1")]
+position = Vector2(0, -1)
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("2_76ybr")]
+position = Vector2(5.9604645e-08, -103)
+rotation = 0.0035936993
+scale = Vector2(1.4, 1.4)
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D"]
+position = Vector2(-0.5882315, 0.0021133423)
+zoom = Vector2(3, 3)
+limit_left = 177
+limit_top = 103
+limit_right = 655
+limit_bottom = 563
+
+[node name="CanvasLayer" type="CanvasLayer" parent="CharacterBody2D"]
+layer = 9
+scale = Vector2(2, 2)
+transform = Transform2D(2, 0, 0, 2, 0, 0)
+
+[node name="Clueui" type="Node2D" parent="CharacterBody2D/CanvasLayer"]
+visible = false
+position = Vector2(297, 167)
+rotation = 0.0035936993
+scale = Vector2(1.8418579, 2.1702595)
+metadata/_edit_group_ = true
+
+[node name="Clue" type="Label" parent="CharacterBody2D/CanvasLayer/Clueui"]
+z_index = 5
+anchors_preset = -1
+anchor_right = 0.081
+offset_left = -38.765087
+offset_top = -20.69415
+offset_right = 45.234913
+offset_bottom = 25.639181
+theme_override_fonts/font = ExtResource("5_jtv8s")
+theme_override_font_sizes/font_size = 16
+text = "Kiss  and 
+hug  a  bee"
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Clue view" type="Sprite2D" parent="CharacterBody2D/CanvasLayer/Clueui"]
+z_index = 3
+position = Vector2(-0.010267794, -2.8571196)
+scale = Vector2(12.877753, 6.48595)
+texture = ExtResource("7_jtv8s")
+
+[node name="Closebutton" type="Button" parent="CharacterBody2D/CanvasLayer/Clueui" groups=["button"]]
+z_index = 3
+offset_left = -7.2865577
+offset_top = -39.974068
+offset_right = 15.713442
+offset_bottom = -29.974068
+theme_override_fonts/font = ExtResource("5_jtv8s")
+theme_override_font_sizes/font_size = 7
+theme_override_styles/normal = SubResource("StyleBoxFlat_c81s1")
+text = "X"
+metadata/_edit_use_anchors_ = true
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="CharacterBody2D"]
+layer = 0
+
+[node name="Phone" parent="CharacterBody2D/CanvasLayer2" instance=ExtResource("6_qf6rc")]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -592.0
+offset_top = -325.0
+offset_right = -592.0
+offset_bottom = -325.0
+scale = Vector2(1.0253996, 1.1143057)
+metadata/_edit_group_ = true
+
+[node name="Icon" type="Sprite2D" parent="."]
+position = Vector2(95.99998, -137.00002)
+scale = Vector2(0.16955568, 0.1730957)
+texture = ExtResource("7_n4vm5")
+
+[node name="Area2D" type="Area2D" parent="Icon"]
+position = Vector2(0.79012346, 1.6842117)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Icon/Area2D"]
+position = Vector2(305.8938, 160.07599)
+shape = SubResource("CircleShape2D_qf6rc")
+
+[node name="InteractionLabel" type="Label" parent="Icon"]
+visible = false
+offset_left = 58.977722
+offset_top = 196.42311
+offset_right = 363.97772
+offset_bottom = 245.42311
+theme_override_font_sizes/font_size = 51
+text = "Press E to interact"
+script = ExtResource("4_vwg62")
+
+[node name="Paper" type="Node2D" parent="."]
+
+[node name="ScrollEmpty2" type="Sprite2D" parent="Paper"]
+position = Vector2(-89.00001, -218)
+rotation = -0.08552113
+scale = Vector2(0.9384509, 0.9771542)
+texture = ExtResource("7_jtv8s")
+
+[node name="Area2D" type="Area2D" parent="Paper/ScrollEmpty2"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Paper/ScrollEmpty2/Area2D"]
+position = Vector2(0.091027156, -1.019639)
+shape = SubResource("CircleShape2D_c81s1")
+
+[node name="Ekey" type="Sprite2D" parent="Paper/ScrollEmpty2"]
+visible = false
+position = Vector2(1.1205673e-05, 5.722046e-06)
+scale = Vector2(0.74167347, 0.7475227)
+texture = ExtResource("8_5rvg2")
+script = ExtResource("9_jtv8s")
+
+[node name="ScrollEmpty3" type="Sprite2D" parent="Paper"]
+position = Vector2(140, -269.00003)
+rotation = 0.23212878
+scale = Vector2(1.2043931, 1.3169762)
+skew = 0.028387785
+texture = ExtResource("7_jtv8s")
+
+[node name="Area2D" type="Area2D" parent="Paper/ScrollEmpty3"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Paper/ScrollEmpty3/Area2D"]
+position = Vector2(-0.2139465, -0.7392248)
+shape = SubResource("CircleShape2D_fxnjf")
+
+[node name="InteractionLabel3" type="Sprite2D" parent="Paper/ScrollEmpty3"]
+visible = false
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("8_5rvg2")
+script = ExtResource("11_n4vm5")
+
+[node name="ScrollEmpty4" type="Sprite2D" parent="Paper"]
+position = Vector2(-153, -305)
+rotation = -0.17455105
+scale = Vector2(0.8809604, 0.9545598)
+skew = 0.006880522
+texture = ExtResource("7_jtv8s")
+
+[node name="Area2D" type="Area2D" parent="Paper/ScrollEmpty4"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Paper/ScrollEmpty4/Area2D"]
+position = Vector2(-0.6779146, 0.0033413172)
+shape = SubResource("CircleShape2D_c81s1")
+
+[node name="Ekey2" type="Sprite2D" parent="Paper/ScrollEmpty4"]
+visible = false
+position = Vector2(1.1205673e-05, 5.722046e-06)
+scale = Vector2(0.74167347, 0.7475227)
+texture = ExtResource("8_5rvg2")
+script = ExtResource("11_c81s1")
+
+[node name="Parkour" type="TileMapLayer" parent="."]
+z_index = 2
+texture_filter = 1
+position = Vector2(-1, 0)
+tile_map_data = PackedByteArray("AAD8//n/AQAAAAAAAAD7//n/AQAAAAAAAAD6//n/AQAAAAAAAAD5//n/AQAAAAAAAAD5//r/AQAAAAEAAAD6//r/AQAAAAEAAAD7//r/AQAAAAEAAAD8//r/AQAAAAEAAAD3//j/AQABAAAAAAD1//f/AQABAAAAAAD4//T/AQABAAEAAAD5//P/AQACAAAAAAD5//T/AQADAAEAAAD6//T/AQADAAEAAAD7//T/AQADAAEAAAD7//P/AQADAAEAAAD6//P/AQACAAAAAAABAPf/AQAEAAEAAAABAPb/AQAEAAEAAAACAPb/AQAEAAEAAAACAPX/AQAEAAEAAAD///b/AQAEAAAAAAAAAPb/AQAEAAAAAAABAPX/AQAEAAAAAAACAPT/AQAEAAAAAAADAPX/AQAFAAAAAAADAPT/AQAFAAAAAAAFAPL/AQAGAAEAAAAGAPL/AQAGAAEAAAAHAPL/AQAGAAEAAAAHAPH/AQAGAAEAAAAIAPD/AQAGAAEAAAAIAPH/AQAGAAEAAAAIAPL/AQAGAAEAAAAFAPP/AQAGAAEAAAAGAPP/AQAGAAEAAAAHAPP/AQAGAAEAAAAIAPP/AQAGAAEAAAAJAPP/AQAGAAEAAAAJAPL/AQAGAAEAAAAJAPH/AQAGAAEAAAAJAPD/AQAGAAEAAAD9//L/AQAIAAAAAAD+//L/AQAIAAAAAAAEAO3/AQAGAAEAAAAFAO3/AQAGAAEAAAD+/+7/AQAHAAEAAAD8/+3/AQAHAAEAAAD6/+z/AQAHAAEAAAD0/+z/AQAAAAAAAAD0/+3/AQAAAAEAAAD0/+7/AQAAAAEAAAD1/+7/AQAAAAEAAAD2/+7/AQAAAAEAAAD3/+7/AQAAAAEAAAD4/+7/AQAAAAEAAAD4/+3/AQAAAAEAAAD4/+z/AQAAAAAAAAD9/+r/AQACAAAAAAD+/+r/AQACAAAAAAD//+r/AQACAAAAAAAAAOr/AQACAAAAAAABAOr/AQACAAAAAAACAOr/AQACAAAAAAAAAO//AQAGAAAAAAABAO//AQAGAAAAAAACAO//AQAGAAAAAAADAO//AQAGAAAAAAAGAO7/AQAGAAEAAAAFAO7/AQAGAAEAAAAKAO//AQAGAAEAAAAKAPD/AQAGAAEAAAAKAPH/AQAGAAEAAAAKAPL/AQAGAAEAAAAKAPP/AQAGAAEAAAD///H/AQAGAAEAAAD///L/AQAGAAEAAAA=")
+tile_set = SubResource("TileSet_5rvg2")
+physics_quadrant_size = 17
+
+[connection signal="pressed" from="CharacterBody2D/CanvasLayer/Clueui/Closebutton" to="." method="_on_closebutton_pressed"]
+[connection signal="body_entered" from="Icon/Area2D" to="Icon/InteractionLabel" method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Icon/Area2D" to="Icon/InteractionLabel" method="_on_area_2d_body_exited"]
+[connection signal="body_entered" from="Paper/ScrollEmpty2/Area2D" to="Paper/ScrollEmpty2/Ekey" method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Paper/ScrollEmpty2/Area2D" to="Paper/ScrollEmpty2/Ekey" method="_on_area_2d_body_exited"]
+[connection signal="body_entered" from="Paper/ScrollEmpty3/Area2D" to="Paper/ScrollEmpty3/InteractionLabel3" method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Paper/ScrollEmpty3/Area2D" to="Paper/ScrollEmpty3/InteractionLabel3" method="_on_area_2d_body_exited"]
+[connection signal="body_entered" from="Paper/ScrollEmpty4/Area2D" to="Paper/ScrollEmpty4/Ekey2" method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Paper/ScrollEmpty4/Area2D" to="Paper/ScrollEmpty4/Ekey2" method="_on_area_2d_body_exited"]

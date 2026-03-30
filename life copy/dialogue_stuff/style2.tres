@@ -1,0 +1,63 @@
+[gd_resource type="Resource" script_class="DialogicStyle" load_steps=19 format=3 uid="uid://b7xlk5m5p1d38"]
+
+[ext_resource type="PackedScene" uid="uid://cqpb3ie51rwl5" path="res://addons/dialogic/Modules/DefaultLayoutParts/Base_Default/default_layout_base.tscn" id="1_8xbgs"]
+[ext_resource type="Script" uid="uid://bwg6yncmh2cml" path="res://addons/dialogic/Resources/dialogic_style_layer.gd" id="2_igxha"]
+[ext_resource type="PackedScene" uid="uid://c1k5m0w3r40xf" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_FullBackground/full_background_layer.tscn" id="3_tj5e7"]
+[ext_resource type="PackedScene" uid="uid://cn674foxwedqu" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Input/full_advance_input_layer.tscn" id="4_ifyl2"]
+[ext_resource type="PackedScene" uid="uid://by6waso0mjpjp" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_SpeakerPortraitTextbox/textbox_with_speaker_portrait.tscn" id="5_684ph"]
+[ext_resource type="PackedScene" uid="uid://dsbwnp5hegnu3" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Glossary/glossary_popup_layer.tscn" id="6_qxvdg"]
+[ext_resource type="PackedScene" uid="uid://dhk6j6eb6e3q" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Choices/vn_choice_layer.tscn" id="7_vd5r6"]
+[ext_resource type="PackedScene" uid="uid://cvgf4c6gg0tsy" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_TextInput/text_input_layer.tscn" id="8_nmbe1"]
+[ext_resource type="PackedScene" uid="uid://lx24i8fl6uo" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_History/history_layer.tscn" id="9_k7gcq"]
+[ext_resource type="Script" uid="uid://dv08k6ljua6fm" path="res://addons/dialogic/Resources/dialogic_style.gd" id="10_b33fx"]
+
+[sub_resource type="Resource" id="Resource_bfnvo"]
+script = ExtResource("2_igxha")
+scene = ExtResource("1_8xbgs")
+
+[sub_resource type="Resource" id="Resource_uq65q"]
+script = ExtResource("2_igxha")
+scene = ExtResource("3_tj5e7")
+
+[sub_resource type="Resource" id="Resource_rto0e"]
+script = ExtResource("2_igxha")
+scene = ExtResource("4_ifyl2")
+
+[sub_resource type="Resource" id="Resource_d2urs"]
+script = ExtResource("2_igxha")
+scene = ExtResource("5_684ph")
+
+[sub_resource type="Resource" id="Resource_jr2lj"]
+script = ExtResource("2_igxha")
+scene = ExtResource("6_qxvdg")
+
+[sub_resource type="Resource" id="Resource_4inq0"]
+script = ExtResource("2_igxha")
+scene = ExtResource("7_vd5r6")
+overrides = {
+"sounds_volume": "10.0"
+}
+
+[sub_resource type="Resource" id="Resource_de0jg"]
+script = ExtResource("2_igxha")
+scene = ExtResource("8_nmbe1")
+
+[sub_resource type="Resource" id="Resource_dxc1w"]
+script = ExtResource("2_igxha")
+scene = ExtResource("9_k7gcq")
+
+[resource]
+script = ExtResource("10_b33fx")
+name = "style"
+layer_list = Array[String](["10", "11", "12", "13", "14", "15", "16"])
+layer_info = {
+"": SubResource("Resource_bfnvo"),
+"10": SubResource("Resource_uq65q"),
+"11": SubResource("Resource_rto0e"),
+"12": SubResource("Resource_d2urs"),
+"13": SubResource("Resource_jr2lj"),
+"14": SubResource("Resource_4inq0"),
+"15": SubResource("Resource_de0jg"),
+"16": SubResource("Resource_dxc1w")
+}
+metadata/_latest_layer = "14"

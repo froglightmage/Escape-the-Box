@@ -1,0 +1,238 @@
+[gd_scene load_steps=8 format=3 uid="uid://by7j38c7t7qu5"]
+
+[ext_resource type="Script" uid="uid://11yufovrlgmg" path="res://Scenes/phone.gd" id="1_6hkyp"]
+[ext_resource type="Texture2D" uid="uid://cq17lnxa7ndaf" path="res://Assets/Ninja Adventure - Asset Pack/Ui/Dialog/FacesetBox.png" id="1_m5ye2"]
+[ext_resource type="Script" uid="uid://k43icntdue4y" path="res://Skripts/line_edit.gd" id="3_1hxnx"]
+[ext_resource type="Texture2D" uid="uid://di42yqqvy4nkf" path="res://Assets/Ninja Adventure - Asset Pack/Actor/Characters/CamouflageGreen/Faceset.png" id="3_6hkyp"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6hkyp"]
+bg_color = Color(0.60038817, 0.60038817, 0.60038817, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1hxnx"]
+bg_color = Color(0.94509804, 0.92941177, 0.94509804, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wp6br"]
+bg_color = Color(0.98604256, 0.46772105, 0.37371823, 1)
+
+[node name="Phone" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_right = -499.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_6hkyp")
+initial_scene = &"uid://dgugbow7o4hwx"
+other_scene = &"uid://cuvhs53rpf36r"
+
+[node name="Phone2" type="Control" parent="."]
+anchors_preset = 0
+offset_left = 118.0
+offset_top = 1.0
+offset_right = 158.0
+offset_bottom = 41.0
+
+[node name="FacesetBox" type="Sprite2D" parent="Phone2"]
+z_index = 1
+position = Vector2(327.5, 148.5)
+scale = Vector2(1.3958334, 1.3541669)
+texture = ExtResource("1_m5ye2")
+
+[node name="Faceset" type="Sprite2D" parent="Phone2"]
+z_index = 1
+position = Vector2(327, 148.5)
+scale = Vector2(1.4210532, 1.3421055)
+texture = ExtResource("3_6hkyp")
+
+[node name="Topbar" type="ColorRect" parent="Phone2"]
+layout_mode = 0
+offset_left = 285.0
+offset_top = -2.0
+offset_right = 652.0
+offset_bottom = 24.0
+color = Color(0.49747366, 0.49747366, 0.49747366, 1)
+
+[node name="Battery" type="ColorRect" parent="Phone2"]
+layout_mode = 0
+offset_left = 579.0
+offset_top = 4.0
+offset_right = 606.0
+offset_bottom = 17.0
+
+[node name="ColorRect" type="ColorRect" parent="Phone2/Battery"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 22.0
+offset_bottom = 12.0
+color = Color(0.5047687, 0.99808806, 0.67473423, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="Phone2/Battery"]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 3.0
+offset_right = 30.0
+offset_bottom = 10.0
+
+[node name="Timer" type="Label" parent="Phone2"]
+layout_mode = 0
+offset_left = 615.0
+offset_top = -1.0
+offset_right = 652.0
+offset_bottom = 25.0
+text = "1:58"
+
+[node name="Contact" type="Label" parent="Phone2"]
+z_index = 1
+layout_mode = 0
+offset_left = 292.0
+offset_top = 32.0
+offset_right = 422.0
+offset_bottom = 74.0
+theme_override_font_sizes/font_size = 30
+text = "Contacts"
+
+[node name="ColorRect3" type="ColorRect" parent="Phone2"]
+layout_mode = 0
+offset_left = 285.0
+offset_top = 24.0
+offset_right = 652.0
+offset_bottom = 94.0
+color = Color(0, 0.56387967, 0.5638796, 1)
+
+[node name="ColorRect" type="ColorRect" parent="Phone2"]
+layout_mode = 0
+offset_left = 286.0
+offset_top = 84.0
+offset_right = 652.0
+offset_bottom = 581.0
+color = Color(0.9432135, 0.9290488, 0.94346446, 1)
+
+[node name="Box_demon" type="Label" parent="Phone2"]
+z_index = 2
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.035
+anchor_bottom = 0.018000001
+offset_left = 368.0
+offset_top = 129.0
+offset_right = 523.6
+offset_bottom = 167.28
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 28
+text = "Box Devil"
+
+[node name="Button" type="Button" parent="Phone2" groups=["button"]]
+layout_mode = 0
+offset_left = 578.0
+offset_top = 20.0
+offset_right = 652.0
+offset_bottom = 87.0
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_6hkyp")
+text = "+"
+
+[node name="Box_demon_button" type="Button" parent="Phone2" groups=["button"]]
+layout_mode = 0
+offset_left = 287.0336
+offset_top = 95.57646
+offset_right = 552.4905
+offset_bottom = 200.77786
+rotation = 0.0062031
+theme_override_styles/normal = SubResource("StyleBoxFlat_1hxnx")
+
+[node name="Input" type="Control" parent="."]
+visible = false
+anchors_preset = 0
+offset_left = -308.0
+offset_top = 139.0
+offset_right = -268.0
+offset_bottom = 179.0
+
+[node name="ColorRect2" type="ColorRect" parent="Input"]
+layout_mode = 0
+offset_left = 747.0
+offset_top = 185.0
+offset_right = 1032.0
+offset_bottom = 354.0
+color = Color(0.82695824, 0.9841235, 0.83972317, 1)
+
+[node name="LineEdit" type="LineEdit" parent="Input"]
+layout_mode = 0
+offset_left = 770.0
+offset_top = 269.0
+offset_right = 1011.0
+offset_bottom = 332.0
+theme_override_font_sizes/font_size = 30
+max_length = 10
+virtual_keyboard_type = 4
+script = ExtResource("3_1hxnx")
+
+[node name="Label" type="Label" parent="Input"]
+layout_mode = 0
+offset_left = 750.0
+offset_top = 207.0
+offset_right = 1034.0
+offset_bottom = 270.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 24
+text = "Enter a phone number"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button2" type="Button" parent="Input" groups=["button"]]
+layout_mode = 0
+offset_left = 749.0
+offset_top = 186.0
+offset_right = 780.0
+offset_bottom = 220.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_6hkyp")
+text = "X"
+
+[node name="Call" type="Control" parent="."]
+visible = false
+anchors_preset = 0
+offset_left = 2.0
+offset_top = -23.0
+offset_right = 2.0
+offset_bottom = -23.0
+
+[node name="ColorRect2" type="ColorRect" parent="Call"]
+layout_mode = 0
+offset_left = 434.0
+offset_top = 241.0
+offset_right = 733.0
+offset_bottom = 327.0
+color = Color(0.2946496, 0.32238108, 0.48923588, 1)
+
+[node name="Label" type="Label" parent="Call"]
+layout_mode = 0
+offset_left = 455.0
+offset_top = 263.0
+offset_right = 714.0
+offset_bottom = 299.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 26
+text = "Calling ##########"
+
+[node name="Closebutton" type="Button" parent="." groups=["button"]]
+layout_mode = 0
+offset_left = 512.0
+offset_top = 507.0
+offset_right = 655.0
+offset_bottom = 563.0
+theme_override_font_sizes/font_size = 31
+theme_override_styles/normal = SubResource("StyleBoxFlat_wp6br")
+text = "Close"
+
+[connection signal="pressed" from="Phone2/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Phone2/Box_demon_button" to="." method="_on_box_demon_button_pressed"]
+[connection signal="text_changed" from="Input/LineEdit" to="Input/LineEdit" method="_on_text_changed"]
+[connection signal="text_submitted" from="Input/LineEdit" to="Input/LineEdit" method="_on_text_submitted"]
+[connection signal="pressed" from="Input/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Closebutton" to="." method="_on_closebutton_pressed"]

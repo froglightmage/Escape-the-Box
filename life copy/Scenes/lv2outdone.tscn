@@ -1,0 +1,276 @@
+[gd_scene load_steps=13 format=3 uid="uid://drelo0pl8ir0b"]
+
+[ext_resource type="Script" uid="uid://bx2bhtvqnn5ot" path="res://Skripts/switch_to_lv_3.gd" id="1_6oepc"]
+[ext_resource type="Texture2D" uid="uid://dspp5wjkuexi1" path="res://Assets/Other/boxhead/Image_20260320_160103_059.png" id="2_4axda"]
+[ext_resource type="Texture2D" uid="uid://c0wa05u50e1b1" path="res://Assets/Other/boxhead/Image_20260320_160103_068.png" id="3_qfwns"]
+[ext_resource type="Texture2D" uid="uid://bo4jvi2kp1c4v" path="res://Assets/Other/boxhead/Image_20260320_160103_078.png" id="4_qosav"]
+[ext_resource type="Texture2D" uid="uid://b7x7047sc86jd" path="res://Assets/Other/boxhead/Image_20260320_160103_088.png" id="5_jn0cj"]
+[ext_resource type="Texture2D" uid="uid://cfqdrmwbfwo5r" path="res://Assets/Other/boxhead/Image_20260320_160103_109.png" id="6_hxxes"]
+[ext_resource type="Texture2D" uid="uid://57oxj0a3qtlg" path="res://Assets/Other/boxhead/Image_20260320_160103_103.png" id="7_hsbjh"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vcpiq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_4axda")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_qfwns")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_qosav")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_jn0cj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_hxxes")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_hsbjh")
+}],
+"loop": false,
+"name": &"sizeup",
+"speed": 5.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bgq2k"]
+bg_color = Color(0.5592148, 0.82665706, 0.60038817, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+corner_detail = 13
+
+[sub_resource type="Animation" id="Animation_qfwns"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Button:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Label2:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("ColorRect2:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("ColorRect:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_4axda"]
+resource_name = "sizeup"
+length = 1.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Button:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Label2:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("ColorRect2:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("ColorRect:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qosav"]
+_data = {
+&"RESET": SubResource("Animation_qfwns"),
+&"sizeup": SubResource("Animation_4axda")
+}
+
+[node name="lv2outdone" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_6oepc")
+initial_scene = &"uid://cxdydikkcffc1"
+
+[node name="ColorRect" type="ColorRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 33.0
+offset_top = 137.0
+offset_right = 580.0
+offset_bottom = 245.0
+color = Color(0.8165848, 0.5333946, 0.27752525, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 48.0
+offset_top = 242.0
+offset_right = 570.0
+offset_bottom = 301.0
+color = Color(0.8156863, 0.53333336, 0.2784314, 1)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+z_index = -1
+position = Vector2(575.125, 318.50006)
+scale = Vector2(1.8902344, 1.8895835)
+sprite_frames = SubResource("SpriteFrames_vcpiq")
+animation = &"sizeup"
+autoplay = "sizeup"
+metadata/_edit_lock_ = true
+
+[node name="Label" type="Label" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -535.0
+offset_top = -182.0
+offset_right = -15.0
+offset_bottom = -86.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 70
+text = "Level Complete"
+
+[node name="Button" type="Button" parent="." groups=["button"]]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -424.0
+offset_top = 52.0
+offset_right = -105.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 34
+theme_override_styles/normal = SubResource("StyleBoxFlat_bgq2k")
+text = "Next Level"
+
+[node name="Label2" type="Label" parent="."]
+visible = false
+z_index = 1
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -519.0
+offset_top = -70.0
+offset_right = -19.0
+offset_bottom = -34.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 26
+text = "You unshank yourself to escape the box"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_qosav")
+}
+autoplay = "sizeup"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

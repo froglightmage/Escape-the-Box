@@ -1,0 +1,209 @@
+[gd_scene load_steps=17 format=3 uid="uid://bmslufxxrnmcy"]
+
+[ext_resource type="Script" uid="uid://c5cpdejqjg7yk" path="res://Scenes/boxburn.gd" id="1_dh8aj"]
+[ext_resource type="Texture2D" uid="uid://yitmfh2ujg24" path="res://Assets/Other/Boxburn/Image_20260316_150523_155.png" id="1_py6fs"]
+[ext_resource type="Texture2D" uid="uid://css3w1su1opq4" path="res://Assets/Other/Boxburn/Image_20260316_150523_113.png" id="2_nyx15"]
+[ext_resource type="Texture2D" uid="uid://dijuc5v2705pw" path="res://Assets/Other/Boxburn/Image_20260316_150523_166.png" id="3_bo88k"]
+[ext_resource type="Texture2D" uid="uid://myyq66gitq76" path="res://Assets/Other/Boxburn/Image_20260316_150523_184.png" id="4_51oj8"]
+[ext_resource type="Texture2D" uid="uid://uuawy25j17bo" path="res://Assets/Other/Boxburn/Image_20260316_150523_194.png" id="5_hdrni"]
+[ext_resource type="Texture2D" uid="uid://c732fre4sgtj1" path="res://Assets/Other/Boxburn/Image_20260316_150523_213.png" id="6_c3c85"]
+[ext_resource type="Texture2D" uid="uid://n2ehpqsqgr2l" path="res://Assets/Other/Boxburn/Image_20260316_150523_227.png" id="7_dh8aj"]
+[ext_resource type="Texture2D" uid="uid://boe8vn76ntqd1" path="res://Assets/Other/Boxburn/Image_20260316_150523_241.png" id="8_ufpbl"]
+[ext_resource type="Texture2D" uid="uid://b252xv5jw54b6" path="res://Assets/Other/Boxburn/Image_20260316_150523_253.png" id="9_lvk7i"]
+[ext_resource type="Texture2D" uid="uid://dsl3gyan6qrmy" path="res://Assets/Other/Boxburn/Image_20260316_150523_257.png" id="10_e5fc0"]
+[ext_resource type="Texture2D" uid="uid://ms838hlw74w2" path="res://Assets/Other/Boxburn/Image_20260316_150523_262.png" id="11_6yjhd"]
+[ext_resource type="AudioStream" uid="uid://dl1f8ns0ecs1a" path="res://Assets/Soundeffects/engyclick-firewood-burning-sound-179862.mp3" id="13_ufpbl"]
+
+[sub_resource type="Animation" id="Animation_oj37y"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Camera2D:zoom")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1.55)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Camera2D:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(574, 331)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Image20260316150523155:texture")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("1_py6fs")]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Image20260316150523155:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Image20260316150523155:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(606, 325)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("AudioStreamPlayer2D:playing")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_7ygx8"]
+resource_name = "fire"
+length = 1.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Camera2D:zoom")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [Vector2(0.935, 1.57)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Camera2D:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [Vector2(607, 307)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Image20260316150523155:texture")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.23333333, 0.36666667, 0.5, 0.6333333, 0.76666665, 0.9, 1.0333333, 1.1666666, 1.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("1_py6fs"), ExtResource("2_nyx15"), ExtResource("3_bo88k"), ExtResource("4_51oj8"), ExtResource("5_hdrni"), ExtResource("6_c3c85"), ExtResource("7_dh8aj"), ExtResource("8_ufpbl"), ExtResource("9_lvk7i"), ExtResource("10_e5fc0"), ExtResource("11_6yjhd")]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Image20260316150523155:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [Vector2(1, 1), Vector2(2, 2)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Image20260316150523155:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [Vector2(606, 325)]
+}
+tracks/5/type = "method"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath(".")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(1.3),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"_animation_end"
+}]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("AudioStreamPlayer2D:playing")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 1.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_bo88k"]
+_data = {
+&"RESET": SubResource("Animation_oj37y"),
+&"fire": SubResource("Animation_7ygx8")
+}
+
+[node name="boxburn" type="Node2D"]
+script = ExtResource("1_dh8aj")
+initial_scene = &"res://Scenes/lv1outdone.tscn"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_bo88k")
+}
+autoplay = "fire"
+
+[node name="Camera2D" type="Camera2D" parent="."]
+z_index = 1
+position = Vector2(574, 331)
+zoom = Vector2(1, 1.55)
+
+[node name="Image20260316150523155" type="Sprite2D" parent="."]
+position = Vector2(606, 325)
+texture = ExtResource("1_py6fs")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("13_ufpbl")
+stream_paused = true

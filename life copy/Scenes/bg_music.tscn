@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://wee3ahtcyk5r"]
+
+[ext_resource type="AudioStream" uid="uid://bd3x186ck5sac" path="res://Assets/Soundeffects/pripac-cozy-game-beats-323490.mp3" id="1_wrh0v"]
+
+[node name="bg_music" type="AudioStreamPlayer2D"]
+stream = ExtResource("1_wrh0v")
+volume_db = -9.233
+autoplay = true

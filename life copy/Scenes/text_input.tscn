@@ -1,0 +1,22 @@
+[gd_scene load_steps=2 format=3 uid="uid://csnn6wwbkko1p"]
+
+[ext_resource type="Script" uid="uid://bbt3msowrr6rn" path="res://Skripts/text_input.gd" id="1_gj0j0"]
+
+[node name="Text input" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_gj0j0")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 269.0
+offset_top = 306.0
+offset_right = 332.0
+offset_bottom = 340.0
+
+[node name="LineEdit" type="LineEdit" parent="."]
+layout_mode = 0
+offset_left = 265.0
+offset_top = 256.0
+offset_right = 333.5625
+offset_bottom = 287.0

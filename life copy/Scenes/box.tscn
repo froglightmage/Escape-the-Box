@@ -1,0 +1,42 @@
+[gd_scene load_steps=5 format=3 uid="uid://7nbc1w53xext"]
+
+[ext_resource type="Texture2D" uid="uid://dy0nw8jikqkda" path="res://Assets/Other/Box.png" id="1_wrm1d"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_qxrlw"]
+distance = 14.0
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_wrm1d"]
+normal = Vector2(0.999928, -0.011999136)
+distance = 294.0028
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_3dryh"]
+normal = Vector2(-0.9999991, 0.0013550123)
+distance = -756.998
+
+[node name="Box" type="Node2D"]
+
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_left = -450.0
+offset_top = -716.0
+offset_right = 440.0
+offset_bottom = 154.0
+texture = ExtResource("1_wrm1d")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="Floor" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1, -61)
+shape = SubResource("WorldBoundaryShape2D_qxrlw")
+
+[node name="Left wall" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(-488, -242)
+shape = SubResource("WorldBoundaryShape2D_wrm1d")
+
+[node name="Right wall" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(-588, -241)
+shape = SubResource("WorldBoundaryShape2D_3dryh")
+
+[node name="Left wall2" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(24.00003, -721)
+rotation = 1.5707964
+shape = SubResource("WorldBoundaryShape2D_wrm1d")

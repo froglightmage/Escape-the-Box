@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://6x7utt8rndiq"
+path="res://.godot/imported/soundreality-game-over-man-136233 (1).mp3-cb07452bb7fc83f3a22443a51a5a6306.mp3str"
+
+[deps]
+
+source_file="res://Assets/Soundeffects/soundreality-game-over-man-136233 (1).mp3"
+dest_files=["res://.godot/imported/soundreality-game-over-man-136233 (1).mp3-cb07452bb7fc83f3a22443a51a5a6306.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

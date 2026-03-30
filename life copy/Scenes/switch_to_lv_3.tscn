@@ -1,0 +1,65 @@
+[gd_scene load_steps=4 format=3 uid="uid://cv4tgynvvxyn0"]
+
+[ext_resource type="Script" uid="uid://bx2bhtvqnn5ot" path="res://Skripts/switch_to_lv_3.gd" id="1_hnddl"]
+[ext_resource type="Texture2D" uid="uid://vtfhlufp3lks" path="res://Assets/Other/Image_20260320_174912_968.png" id="2_3dgld"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bgq2k"]
+bg_color = Color(0.5592148, 0.82665706, 0.60038817, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+corner_detail = 13
+
+[node name="switch_to_lv_3" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hnddl")
+initial_scene = &"uid://cxdydikkcffc1"
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -413.0
+offset_top = -180.0
+offset_right = 107.0
+offset_bottom = -84.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 70
+text = "Level Complete"
+
+[node name="Button" type="Button" parent="." groups=["button"]]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -336.0
+offset_top = -10.0
+offset_right = -17.0
+offset_bottom = 88.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 34
+theme_override_styles/normal = SubResource("StyleBoxFlat_bgq2k")
+text = "Next Level"
+
+[node name="Image20260320174912968" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(574.0001, 319.25)
+scale = Vector2(1.9218752, 1.903125)
+texture = ExtResource("2_3dgld")
+metadata/_edit_lock_ = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

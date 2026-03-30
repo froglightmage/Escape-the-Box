@@ -1,0 +1,22 @@
+One year later...
+Me: What hap—
+box_demon: Welcome back mortal!
+Me: NOT THIS AGAIN!
+if {level_1_in} == true:
+	Me: You said you would release me
+	box_demon: Ya....
+	box_demon: But I never said I wouldn't bring you back!
+else:
+	box_demon: You didn't beat it properly
+box_demon: So.... I shrank you again! Hehehehehe
+Me: WHAT YOU CAN'T JUST—
+box_demon: But I made this puzzle parkour just for you
+box_demon: Tell you what, this is the last time I'll trap you
+box_demon: Just do my parkour and reach the pumpkin
+box_demon: Then I will release you and never trap you again
+box_demon: Deal?
+Me: Ugh, fine
+box_demon: You'll need this shrinkatator, press "z", "-" or "i" to use it and shrink.
+box_demon: And this enlargamati, press "x", "+" or "o" to use it
+box_demon: Good luck!
+[end_timeline]

@@ -1,0 +1,40 @@
+[style name="style3"]
+if {voiceover} == false:
+	Me: Huh? Where am I?
+	Me: Last thing I remember I was stuck opening my  delivery...
+	Me: And now I'm here...
+	Me: And...
+	Me: OH MY GOD I'M TINY
+	box_demon: Greetings mortal!
+	Me: What? Who are you?
+	box_demon: I am the great box demon, lord of delivery boxes.
+	Me: How did I get here?
+	box_demon: Oh you opened my favorite box and I was bored so I decided to have some fun. I shrank you and now you are stuck in my box. Mawhahahahah
+	Me: ...
+	box_demon: Oh don't be like that. Tell you what, I will let you out after you beat my monsters
+	box_demon: I'll even give you this mini flame thrower to fight with. Press E to use it.
+	Me: wait...
+	box_demon: Battle begins now! Good luck!
+if {voiceover} == true:
+	Me: Huh? Where am I?
+	Me: Last thing I remember I was stuck opening my  delivery...
+	Me: And now I'm here...
+	Me: And...
+	Me: OH MY GOD I'M TINY
+	[voice path="res://Assets/Voiceover/New Recording 18.mp3" volume="0.0"]
+	box_demon: Greetings mortal!
+	Me: What? Who are you?
+	[voice path="res://Assets/Voiceover/New Recording 19.mp3" volume="0.0"]
+	box_demon: I am the great box demon, lord of delivery boxes.
+	Me: How did I get here?
+	[voice path="res://Assets/Voiceover/New Recording 20.mp3" volume="0.0"]
+	box_demon: Oh you opened my favorite box and I was bored so I decided to have some fun. I shrank you and now you are stuck in my box. Mawhahahahah
+	Me: ...
+	[voice path="res://Assets/Voiceover/New Recording 21.mp3" volume="0.0"]
+	box_demon: Oh don't be like that. Tell you what, I will let you out after you beat my monsters
+	[voice path="res://Assets/Voiceover/New Recording 22.mp3" volume="0.0"]
+	box_demon: I'll even give you this mini flame thrower to fight with. Press E to use it.
+	Me: wait...
+	[voice path="res://Assets/Voiceover/New Recording 23.mp3" volume="0.0"]
+	box_demon: Battle begins now! Good luck!
+[end_timeline]

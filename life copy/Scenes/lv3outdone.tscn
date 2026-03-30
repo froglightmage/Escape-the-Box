@@ -1,0 +1,75 @@
+[gd_scene load_steps=4 format=3 uid="uid://cuvhs53rpf36r"]
+
+[ext_resource type="Script" uid="uid://8sgbtd0j1jnq" path="res://Scenes/lv_3_done.gd" id="1_msrd5"]
+[ext_resource type="Texture2D" uid="uid://dj780r3s2mvir" path="res://Assets/Other/Image_20260320_191859_194.png" id="2_sybo4"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bgq2k"]
+bg_color = Color(0.5592148, 0.82665706, 0.60038817, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+corner_detail = 13
+
+[node name="lv3indone" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_msrd5")
+initial_scene = &"uid://csyv403whtkny"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -558.0
+offset_top = -291.0
+offset_right = 205.0
+offset_bottom = 261.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 47
+alignment = 1
+metadata/_edit_group_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 7
+
+[node name="Label" type="Label" parent="VBoxContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 70
+text = "Level Complete"
+
+[node name="Label2" type="Label" parent="VBoxContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+text = "Suzy freed you"
+
+[node name="Button" type="Button" parent="VBoxContainer" groups=["button"]]
+custom_minimum_size = Vector2(400, 100)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 34
+theme_override_styles/normal = SubResource("StyleBoxFlat_bgq2k")
+text = "Reveal Ending"
+
+[node name="Image20260320191859194" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(573.25, 323.75003)
+scale = Vector2(0.6085937, 0.6078704)
+texture = ExtResource("2_sybo4")
+metadata/_edit_lock_ = true
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]

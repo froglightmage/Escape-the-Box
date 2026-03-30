@@ -1,0 +1,10 @@
+Ring, ring, ring
+box_devil: Have you figured out the password yet?
+[text_input text="Enter password:" var="password" allow_empty="true"]
+if {password} == "xob":
+	box_devil: Bingo!
+	box_devil: I guess this is goodbye then...
+	[signal arg="guessed"]
+else:
+	box_devil: Keep thinking
+[end_timeline]
